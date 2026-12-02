@@ -2,34 +2,27 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//DSBmobile Sync//DE
 BEGIN:VEVENT
-SUMMARY:ENTFALL: MA (6 - 7. Std)
-DTSTART;TZID=Europe/Berlin:20260824T124000
-DTEND;TZID=Europe/Berlin:20260824T141500
-UID:dsb-2026-08-24-6 - 7-MA----@dsbsync
-DESCRIPTION:Klasse: 9C\nVertreter: ---\nFach: MA\nDetails: --- | A008 | --
- - | entfällt
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:VERTRETUNG (RH): MU (2. Std)
 DTSTART;TZID=Europe/Berlin:20260824T085000
 DTEND;TZID=Europe/Berlin:20260824T093500
 UID:dsb-2026-08-24-2-MU-RH@dsbsync
-DESCRIPTION:Klasse: 9C\nVertreter: RH\nFach: MU\nDetails: MU | A303 | ???
+DESCRIPTION:Klasse: 9C\nVertreter: RH\nFach: MU\nDetails: MU | A303 | A110
+  | Raumänderung
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VERTRETUNG (???): MA/INF (2. Std)
+SUMMARY:ENTFALL: MA/INF (2. Std)
 DTSTART;TZID=Europe/Berlin:20260824T085000
 DTEND;TZID=Europe/Berlin:20260824T093500
-UID:dsb-2026-08-24-2-MA/INF-???@dsbsync
-DESCRIPTION:Klasse: 9C\nVertreter: ???\nFach: MA/INF\nDetails: MA/INF | A-
- 115 | A-115
+UID:dsb-2026-08-24-2-MA/INF----@dsbsync
+DESCRIPTION:Klasse: 9C\nVertreter: ---\nFach: MA/INF\nDetails: --- | A-115
+  | --- | Kurs BOR Aufgaben
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VERTRETUNG (???): MA (7. Std)
+SUMMARY:ENTFALL: MA (7. Std)
 DTSTART;TZID=Europe/Berlin:20260824T133000
 DTEND;TZID=Europe/Berlin:20260824T141500
-UID:dsb-2026-08-24-7-MA-???@dsbsync
-DESCRIPTION:Klasse: 9C\nVertreter: ???\nFach: MA\nDetails: MA | A106 | A10
- 6
+UID:dsb-2026-08-24-7-MA----@dsbsync
+DESCRIPTION:Klasse: 9C\nVertreter: ---\nFach: MA\nDetails: --- | A106 | --
+ - | entfällt
 END:VEVENT
 END:VCALENDAR
