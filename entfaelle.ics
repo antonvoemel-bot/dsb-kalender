@@ -2,12 +2,19 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//DSBmobile Sync//DE
 BEGIN:VEVENT
-SUMMARY:VERTRETUNG (???): EK (4 - 5. Std)
+SUMMARY:VERTRETUNG (SG): EK (4. Std)
 DTSTART;TZID=Europe/Berlin:20260824T104500
+DTEND;TZID=Europe/Berlin:20260824T113000
+UID:dsb-2026-08-24-4-EK-SG@dsbsync
+DESCRIPTION:Klasse: 9C\nVertreter: SG\nFach: EK\nDetails: EK | A305 | A111
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VERTRETUNG (KL): EK (5. Std)
+DTSTART;TZID=Europe/Berlin:20260824T115000
 DTEND;TZID=Europe/Berlin:20260824T123500
-UID:dsb-2026-08-24-4 - 5-EK-???@dsbsync
-DESCRIPTION:Klasse: 9C\nVertreter: ???\nFach: EK\nDetails: EK | A305 | A30
- 5
+UID:dsb-2026-08-24-5-EK-KL@dsbsync
+DESCRIPTION:Klasse: 9C\nVertreter: KL\nFach: EK\nDetails: MA | A305 | A111
+  | statt 7. Stunde
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:VERTRETUNG (KL): MA (6. Std)
@@ -21,7 +28,8 @@ SUMMARY:VERTRETUNG (KL): MA (7. Std)
 DTSTART;TZID=Europe/Berlin:20260824T133000
 DTEND;TZID=Europe/Berlin:20260824T141500
 UID:dsb-2026-08-24-7-MA-KL@dsbsync
-DESCRIPTION:Klasse: 9C\nVertreter: KL\nFach: MA\nDetails: MA | A008 | A008
+DESCRIPTION:Klasse: 9C\nVertreter: KL\nFach: MA\nDetails: --- | A008 | ---
+  | vorgezogen
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:VERTRETUNG (LE): DE (1 - 2. Std)
@@ -31,17 +39,10 @@ UID:dsb-2026-08-24-1 - 2-DE-LE@dsbsync
 DESCRIPTION:Klasse: 9C\nVertreter: LE\nFach: DE\nDetails: DE | A307 | ???
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VERTRETUNG (???): SP (4 - 5. Std)
+SUMMARY:VERTRETUNG (???): SP (4 - 6. Std)
 DTSTART;TZID=Europe/Berlin:20260824T104500
-DTEND;TZID=Europe/Berlin:20260824T123500
-UID:dsb-2026-08-24-4 - 5-SP-???@dsbsync
-DESCRIPTION:Klasse: 9C\nVertreter: ???\nFach: SP\nDetails: SP | THL | THL
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:VERTRETUNG (???): SP (6. Std)
-DTSTART;TZID=Europe/Berlin:20260824T124000
 DTEND;TZID=Europe/Berlin:20260824T132500
-UID:dsb-2026-08-24-6-SP-???@dsbsync
+UID:dsb-2026-08-24-4 - 6-SP-???@dsbsync
 DESCRIPTION:Klasse: 9C\nVertreter: ???\nFach: SP\nDetails: SP | THL | THL
 END:VEVENT
 END:VCALENDAR
