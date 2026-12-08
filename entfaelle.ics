@@ -43,14 +43,22 @@ SUMMARY:VERTRETUNG (KL): SP (4. Std)
 DTSTART;TZID=Europe/Berlin:20260824T104500
 DTEND;TZID=Europe/Berlin:20260824T113000
 UID:dsb-2026-08-24-4-SP-KL@dsbsync
-DESCRIPTION:Klasse: 9C\nVertreter: KL\nFach: SP\nDetails: MA | THL | ??? |
+DESCRIPTION:Klasse: 9C\nVertreter: KL\nFach: SP\nDetails: MA | THL | THL |
   statt 7. Stunde
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:ENTFALL: SP (5 - 6. Std)
+SUMMARY:ENTFALL: SP (5. Std)
 DTSTART;TZID=Europe/Berlin:20260824T115000
+DTEND;TZID=Europe/Berlin:20260824T123500
+UID:dsb-2026-08-24-5-SP----@dsbsync
+DESCRIPTION:Klasse: 9C\nVertreter: ---\nFach: SP\nDetails: --- | THL | ---
+  | entfällt
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ENTFALL: SP (6. Std)
+DTSTART;TZID=Europe/Berlin:20260824T124000
 DTEND;TZID=Europe/Berlin:20260824T132500
-UID:dsb-2026-08-24-5 - 6-SP----@dsbsync
+UID:dsb-2026-08-24-6-SP----@dsbsync
 DESCRIPTION:Klasse: 9C\nVertreter: ---\nFach: SP\nDetails: --- | THL | ---
   | entfällt
 END:VEVENT
