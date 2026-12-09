@@ -13,8 +13,8 @@ SUMMARY:VERTRETUNG (KL): SP (4. Std)
 DTSTART;TZID=Europe/Berlin:20260824T104500
 DTEND;TZID=Europe/Berlin:20260824T113000
 UID:dsb-2026-08-24-4-SP-KL@dsbsync
-DESCRIPTION:Klasse: 9C\nVertreter: KL\nFach: SP\nDetails: MA | THL | THL |
-  statt 7. Stunde
+DESCRIPTION:Klasse: 9C\nVertreter: KL\nFach: SP\nDetails: MA | THL | A313 
+ | statt 7. Stunde
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ENTFALL: SP (5 - 6. Std)
