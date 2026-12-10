@@ -2,35 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//DSBmobile Sync//DE
 BEGIN:VEVENT
-SUMMARY:VERTRETUNG (LE): DE (1 - 2. Std)
-DTSTART;TZID=Europe/Berlin:20260824T080000
-DTEND;TZID=Europe/Berlin:20260824T093500
-UID:dsb-2026-08-24-1 - 2-DE-LE@dsbsync
-DESCRIPTION:Klasse: 9C\nVertreter: LE\nFach: DE\nDetails: DE | A307 | A305
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:VERTRETUNG (KL): SP (4. Std)
-DTSTART;TZID=Europe/Berlin:20260824T104500
-DTEND;TZID=Europe/Berlin:20260824T113000
-UID:dsb-2026-08-24-4-SP-KL@dsbsync
-DESCRIPTION:Klasse: 9C\nVertreter: KL\nFach: SP\nDetails: MA | THL | A313 
- | statt 7. Stunde
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ENTFALL: SP (5 - 6. Std)
-DTSTART;TZID=Europe/Berlin:20260824T115000
-DTEND;TZID=Europe/Berlin:20260824T132500
-UID:dsb-2026-08-24-5 - 6-SP----@dsbsync
-DESCRIPTION:Klasse: 9C\nVertreter: ---\nFach: SP\nDetails: --- | THL | ---
-  | entfällt
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ENTFALL: MA (7. Std)
-DTSTART;TZID=Europe/Berlin:20260824T133000
-DTEND;TZID=Europe/Berlin:20260824T141500
-UID:dsb-2026-08-24-7-MA----@dsbsync
-DESCRIPTION:Klasse: 9C\nVertreter: ---\nFach: MA\nDetails: --- | A106 | --
- - | vorgezogen
+SUMMARY:ENTFALL: 3.FS-La (8. Std)
+DTSTART;TZID=Europe/Berlin:20260824T142000
+DTEND;TZID=Europe/Berlin:20260824T150500
+UID:dsb-2026-08-24-8-3.FS-La----@dsbsync
+DESCRIPTION:Klasse: 9C\nVertreter: ---\nFach: 3.FS-La\nDetails: --- | A312
+  | --- | Aufgaben SO
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ENTFALL: 3.FS-La (8. Std)
