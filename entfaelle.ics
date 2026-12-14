@@ -10,10 +10,18 @@ DESCRIPTION:Klasse: 9C\nVertreter: ???\nFach: MU\nDetails: MU | A303 | A30
  3
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VERTRETUNG (???): 3.FS-La (1 - 2. Std)
+SUMMARY:VERTRETUNG (???): 3.FS-La (1. Std)
 DTSTART;TZID=Europe/Berlin:20260824T080000
+DTEND;TZID=Europe/Berlin:20260824T084500
+UID:dsb-2026-08-24-1-3.FS-La-???@dsbsync
+DESCRIPTION:Klasse: 9C\nVertreter: ???\nFach: 3.FS-La\nDetails: 3.FS-La | 
+ A306 | A306
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VERTRETUNG (???): 3.FS-La (2. Std)
+DTSTART;TZID=Europe/Berlin:20260824T085000
 DTEND;TZID=Europe/Berlin:20260824T093500
-UID:dsb-2026-08-24-1 - 2-3.FS-La-???@dsbsync
+UID:dsb-2026-08-24-2-3.FS-La-???@dsbsync
 DESCRIPTION:Klasse: 9C\nVertreter: ???\nFach: 3.FS-La\nDetails: 3.FS-La | 
  A306 | A306
 END:VEVENT
