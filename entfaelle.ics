@@ -18,18 +18,10 @@ DESCRIPTION:Klasse: 9C\nVertreter: ---\nFach: 3.FS-La\nDetails: --- | A306
   | --- | Kurs SO entfällt
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:ENTFALL: NaWi (1. Std)
+SUMMARY:ENTFALL: NaWi (1 - 2. Std)
 DTSTART;TZID=Europe/Berlin:20260824T080000
-DTEND;TZID=Europe/Berlin:20260824T084500
-UID:dsb-2026-08-24-1-NaWi----@dsbsync
-DESCRIPTION:Klasse: 9C\nVertreter: ---\nFach: NaWi\nDetails: --- | A207 | 
- --- | Kurs TM entfällt
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ENTFALL: NaWi (2. Std)
-DTSTART;TZID=Europe/Berlin:20260824T085000
 DTEND;TZID=Europe/Berlin:20260824T093500
-UID:dsb-2026-08-24-2-NaWi----@dsbsync
+UID:dsb-2026-08-24-1 - 2-NaWi----@dsbsync
 DESCRIPTION:Klasse: 9C\nVertreter: ---\nFach: NaWi\nDetails: --- | A207 | 
  --- | Kurs TM entfällt
 END:VEVENT
