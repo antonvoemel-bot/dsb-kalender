@@ -2,11 +2,11 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//DSBmobile Sync//DE
 BEGIN:VEVENT
-SUMMARY:VERTRETUNG (???): MU (1 - 2. Std)
+SUMMARY:ENTFALL: MU (1 - 2. Std)
 DTSTART;TZID=Europe/Berlin:20260824T080000
 DTEND;TZID=Europe/Berlin:20260824T093500
-UID:dsb-2026-08-24-1 - 2-MU-???@dsbsync
-DESCRIPTION:Klasse: 9C\nVertreter: ???\nFach: MU\nDetails: MU | A303 | A30
- 3
+UID:dsb-2026-08-24-1 - 2-MU----@dsbsync
+DESCRIPTION:Klasse: 9C\nVertreter: ---\nFach: MU\nDetails: --- | A303 | --
+ - | Kurs RH entfällt
 END:VEVENT
 END:VCALENDAR
