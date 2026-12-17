@@ -2,30 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//DSBmobile Sync//DE
 BEGIN:VEVENT
-SUMMARY:ENTFALL: MU (1 - 2. Std)
-DTSTART;TZID=Europe/Berlin:20260824T080000
-DTEND;TZID=Europe/Berlin:20260824T093500
-UID:dsb-2026-08-24-1 - 2-MU----@dsbsync
-DESCRIPTION:Klasse: 9C\nVertreter: ---\nFach: MU\nDetails: --- | A303 | --
- - | Kurs RH entfällt
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ENTFALL: 3.FS-La (1 - 2. Std)
-DTSTART;TZID=Europe/Berlin:20260824T080000
-DTEND;TZID=Europe/Berlin:20260824T093500
-UID:dsb-2026-08-24-1 - 2-3.FS-La----@dsbsync
-DESCRIPTION:Klasse: 9C\nVertreter: ---\nFach: 3.FS-La\nDetails: --- | A306
-  | --- | Kurs SO entfällt
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ENTFALL: NaWi (1 - 2. Std)
-DTSTART;TZID=Europe/Berlin:20260824T080000
-DTEND;TZID=Europe/Berlin:20260824T093500
-UID:dsb-2026-08-24-1 - 2-NaWi----@dsbsync
-DESCRIPTION:Klasse: 9C\nVertreter: ---\nFach: NaWi\nDetails: --- | A207 | 
- --- | Kurs TM entfällt
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:VERTRETUNG (BT): KStd (1. Std)
 DTSTART;TZID=Europe/Berlin:20260824T080000
 DTEND;TZID=Europe/Berlin:20260824T084500
