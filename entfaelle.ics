@@ -1,4 +1,12 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//DSBmobile Sync//DE
+BEGIN:VEVENT
+SUMMARY:ENTFALL: MA (6 - 7. Std)
+DTSTART;TZID=Europe/Berlin:20260824T124000
+DTEND;TZID=Europe/Berlin:20260824T141500
+UID:dsb-2026-08-24-6 - 7-MA----@dsbsync
+DESCRIPTION:Klasse: 9C\nVertreter: ---\nFach: MA\nDetails: --- | A008 | --
+ - | entfällt
+END:VEVENT
 END:VCALENDAR
